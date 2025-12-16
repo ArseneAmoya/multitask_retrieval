@@ -1,0 +1,16 @@
+2025-10-09 01:57:04,572][ROADMAP][INFO] - test --> mean_average_precision_level0 : 23.23
+[2025-10-09 01:57:04,572][ROADMAP][INFO] - test --> mean_average_precision_at_r_level0 : 14.74
+[2025-10-09 01:57:04,573][ROADMAP][INFO] - test --> mean_reciprocal_rank_level0 : 49.04
+[2025-10-09 01:57:04,573][ROADMAP][INFO] - test --> precision_at_1_level0 : 37.26
+[2025-10-09 01:57:04,573][ROADMAP][INFO] - test --> r_precision_level0 : 25.43
+[2025-10-09 01:57:04,573][ROADMAP][INFO] - test --> recall_at_1_level0 : 37.26
+[2025-10-09 01:57:04,574][ROADMAP][INFO] - test --> recall_at_10_level0 : 71.54
+[2025-10-09 01:57:04,574][ROADMAP][INFO] - test --> recall_at_100_level0 : 91.21
+[2025-10-09 01:57:04,574][ROADMAP][INFO] - test --> recall_at_1000_level0 : 99.81
+[2025-10-09 01:57:04,574][ROADMAP][INFO] - test --> recall_at_16_level0 : 76.64
+[2025-10-09 01:57:04,574][ROADMAP][INFO] - test --> recall_at_2_level0 : 49.02
+[2025-10-09 01:57:04,575][ROADMAP][INFO] - test --> recall_at_20_level0 : 78.66
+[2025-10-09 01:57:04,575][ROADMAP][INFO] - test --> recall_at_30_level0 : 81.71
+[2025-10-09 01:57:04,575][ROADMAP][INFO] - test --> recall_at_32_level0 : 82.32
+[2025-10-09 01:57:04,575][ROADMAP][INFO] - test --> recall_at_4_level0 : 60.01
+[2025-10-09 01:57:04,576][ROADMAP][INFO] - test --> recall_at_8_level0 : 69.11

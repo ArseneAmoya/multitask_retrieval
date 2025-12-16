@@ -1,0 +1,20 @@
+[2025-10-07 21:47:24,491][ROADMAP][INFO] - test --> mean_average_precision_level0 : 50.7
+[2025-10-07 21:47:24,491][ROADMAP][INFO] - test --> mean_average_precision_at_r_level0 : 38.94
+[2025-10-07 21:47:24,491][ROADMAP][INFO] - test --> mean_reciprocal_rank_level0 : 72.02
+[2025-10-07 21:47:24,492][ROADMAP][INFO] - test --> precision_at_1_level0 : 62.72
+[2025-10-07 21:47:24,492][ROADMAP][INFO] - test --> r_precision_level0 : 49.58
+[2025-10-07 21:47:24,492][ROADMAP][INFO] - test --> recall_at_1_level0 : 62.72
+[2025-10-07 21:47:24,493][ROADMAP][INFO] - test --> recall_at_10_level0 : 88.07
+[2025-10-07 21:47:24,493][ROADMAP][INFO] - test --> recall_at_100_level0 : 97.4
+[2025-10-07 21:47:24,493][ROADMAP][INFO] - test --> recall_at_1000_level0 : 99.97
+[2025-10-07 21:47:24,494][ROADMAP][INFO] - test --> recall_at_16_level0 : 90.43
+[2025-10-07 21:47:24,494][ROADMAP][INFO] - test --> recall_at_2_level0 : 73.86
+[2025-10-07 21:47:24,495][ROADMAP][INFO] - test --> recall_at_20_level0 : 91.48
+[2025-10-07 21:47:24,495][ROADMAP][INFO] - test --> recall_at_30_level0 : 93.23
+[2025-10-07 21:47:24,495][ROADMAP][INFO] - test --> recall_at_32_level0 : 93.6
+[2025-10-07 21:47:24,496][ROADMAP][INFO] - test --> recall_at_4_level0 : 81.54
+[2025-10-07 21:47:24,496][ROADMAP][INFO] - test --> recall_at_8_level0 : 86.77
+
+[2025-10-07 21:47:24,497][ROADMAP][INFO] - Epoch took : 0h3m11s
+[2025-10-07 21:47:24,497][ROADMAP][INFO] - Training loop took : 0h1m51s
+[2025-10-07 21:47:24,497][ROADMAP][INFO] - Evaluation step took : 0h1m19s
